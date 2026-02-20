@@ -1,0 +1,13 @@
+<launch>
+    <!-- based on socket_can_bridge package -->
+    <!-- <node pkg="socketcan_bridge" type="socketcan_bridge_node" name="can_bridge_node" output="screen">
+        <param name="~can_device" value="can0" />
+        <remap from="sent_messages" to="/can1_tx" />
+        <remap from="received_messages" to="/can1_rx" />
+    </node> -->
+
+    <node name="grasp_chassis" pkg="grasp_chassis" type="grasp_chassis" output="screen">
+        <rosparam file="$(find grasp_chassis)/cfg/grasp_chassis.yaml" command="load" />
+    </node>
+
+</launch>

@@ -1,0 +1,15 @@
+# ====== request ======
+uint8 id
+bool drive_direction_reverse
+uint8 drive_bridge_mode
+bool high_precision_speed_unit
+uint8 speed_mode
+uint8 angle_feedback_mode
+uint8 drive_board_config
+uint8 pwm_freq_mode
+bool position_feedback_reverse
+
+---
+# ====== response ======
+bool success
+string status

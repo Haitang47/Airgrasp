@@ -1,0 +1,7 @@
+# ====== request ======
+uint8 id
+
+---
+# ====== request ======
+bool success
+string status
